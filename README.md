@@ -8,7 +8,7 @@ Bienvenido al repositorio oficial de **IA AHORA**. Aquí encontrarás los comand
 * **Nombre de la herramienta 1:** Breve descripción de para qué sirve — [Enlace oficial](https://ejemplo.com)
 
 ## 💻 Windows y PC
-* **Truco o utilidad 1:** Breve descripción — [Enlace oficial](https://ejemplo.com)
+* **Microsoft PowerToys:** Colección gratuita de utilidades oficiales de Microsoft para mejorar Windows 10 y 11 — [Descargar desde GitHub](https://github.com/microsoft/PowerToys/releases)
 
 ## 📱 Android y Móviles
 * **App o recurso 1:** Breve descripción — [Enlace oficial](https://ejemplo.com)
@@ -18,4 +18,4 @@ Bienvenido al repositorio oficial de **IA AHORA**. Aquí encontrarás los comand
 
 ---
 
-📺 **Canal de YouTube:** [@IAAHORA](https://www.youtube.com/@IAAHORA)# recursos-ia-ahora
+📺 **Canal de YouTube:** [@IAAHORA](https://www.youtube.com/@IAAHORA)
