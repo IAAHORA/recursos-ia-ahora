@@ -14,7 +14,8 @@ Bienvenido al repositorio oficial de **IA AHORA**. Aquí encontrarás los comand
 * **Everything:** Búsqueda instantánea de archivos por nombre en Windows — [Descargar desde voidtools.com](https://www.voidtools.com/)
 * **LocalSend:** Envío de archivos sin cables entre PC y móvil por Wi-Fi (código abierto) — [Web oficial](https://localsend.org/) | [GitHub oficial](https://github.com/localsend/localsend)
 * **Microsoft PowerToys:** Colección gratuita de utilidades oficiales de Microsoft para mejorar Windows 10 y 11 — [Descargar desde GitHub](https://github.com/microsoft/PowerToys/releases)
-
+* **Windhawk:** Personalización avanzada y modular para Windows 11 (barra de tareas, menú inicio, etc.) — [Web oficial](https://windhawk.net/) | [GitHub oficial](https://github.com/ramensoftware/windhawk)
+* 
 ## 📱 Android y Móviles
 * **App o recurso 1:** Breve descripción — [Enlace oficial](https://ejemplo.com)
 
